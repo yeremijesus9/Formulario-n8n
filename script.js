@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const resetBtn = document.getElementById("reset-btn");
 
   // URL del Webhook de n8n - Reemplaza esto con tu URL real del Webhook de n8n
-  const N8N_WEBHOOK_URL = "https://tu-dominio.n8n.cloud/webhook/tu-webhook";
+  const N8N_WEBHOOK_URL = "https://yeremijesus.app.n8n.cloud/webhook/reserva-restaurante";
 
   // Establecer la fecha mínima como hoy para evitar reservas en el pasado
   const dateInput = document.getElementById("date");
